@@ -40,6 +40,7 @@
   "devDependencies": {
     "@nomicfoundation/hardhat-toolbox": "^3.0.0",
     "@openzeppelin/contracts": "^4.9.2",
-    "hardhat": "^2.16.1"
+    "hardhat": "^2.16.1",
+    "ethers-multicall-utils": "^2.1.4"
   }
 }
